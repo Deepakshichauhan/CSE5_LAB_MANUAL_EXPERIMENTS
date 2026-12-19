@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+  </head>
+  <body>
+    <h2 align="center">Student Registration Form</h2>
+    <hr />
+    <br />
+    <form method="post" action="submit.html">
+      <label for="fname">Full Name:</label>
+      <input
+        id="fname"
+        type="text"
+        name="full_name"
+        placeholder="Enter your full name"
+        required
+      /><br /><br />
+      <label for="email">Email:</label>
+      <input
+        id="email"
+        type="email"
+        name="User_Email"
+        placeholder="Enter valid email address"
+        required
+      /><br /><br />
+      <label for="pass">Password:</label>
+      <input
+        id="pass"
+        type="password"
+        name="user_password"
+        placeholder="Enter password"
+        required
+      /><br /><br />
+      <label>Gender:</label>
+      <input type="radio" id="male" name="gender" value="Male" required />
+      <label for="male">Male</label>
+      <input type="radio" id="female" name="gender" value="female" required />
+      <label for="female">Female</label>
+      <input type="radio" id="other" name="gender" value="other" required />
+      <label for="other">Other</label><br /><br />
+      <label for="courses">Course:</label>
+      <select id="courses" name="course" required>
+        <option value="CSE">CSE</option>
+        <option value="data science">Data Science</option>
+        <option value="cyber security">Cyber Security</option>
+        <option value="" disabled selected>Select Course</option></select
+      ><br /><br />
+      <label for="contact">Contact No:</label>
+      <input
+        id="contact"
+        type="tel"
+        name="user_phone_num"
+        placeholder="Enter your number"
+        required
+      /><br /><br />
+      <label for="address">Address:</label><br />
+      <textarea
+        id="address"
+        name="address_user"
+        cols="50"
+        rows="4"
+        placeholder="Enter your address"
+      ></textarea
+      ><br /><br />
+      <button type="submit" value="submit" name="submit_form">Register</button>
+      <button type="reset" value="reset" name="reset_form">Clear</button>
+    </form>
+    <br />
+    <hr />
+    <p align="center">&copy;2025 Student Registration Portal</p>
+  </body>
+</html>
