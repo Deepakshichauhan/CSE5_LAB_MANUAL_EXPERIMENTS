@@ -4,6 +4,7 @@
 }
 body {
   height: 100vh;
+  background-color: bisque;
 }
 .containers {
   position: fixed;
@@ -21,7 +22,7 @@ body {
   grid-template-columns: 1fr;
   grid-template-rows: 1fr 1fr 1fr 1fr;
   height: 1000px;
-  width: 300px;
+  width: 350px;
   place-items: center;
   gap: 10px;
 }
@@ -30,7 +31,7 @@ body {
     grid-template-columns: 1fr 1fr;
     grid-template-rows: 1fr 1fr;
     height: 500px;
-    width: 600px;
+    width: 700px;
   }
 }
 @media screen and (min-width: 1024px) {
@@ -38,7 +39,7 @@ body {
     grid-template-columns: repeat(4, 1fr);
     grid-template-rows: 1fr;
     height: 250px;
-    width: 1200px;
+    width: 1400px;
   }
 }
 .card {
@@ -48,6 +49,7 @@ body {
   justify-content: center;
   align-items: center;
   border-radius: 10px;
+  box-shadow: 10px 10px 10px rgb(171, 156, 156);
 }
 img {
   width: 150px;
